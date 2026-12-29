@@ -1,0 +1,43 @@
+{
+ "repo": "6300-belgium-apis-for-agents-by-agentpopulation",
+ "title": "Belgium API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6388,
+ "unique_urls": 6388,
+ "services": 85,
+ "formats": {
+  "xml": 568,
+  "json": 5333,
+  "geojson": 481,
+  "csv": 5,
+  "gtfs": 1
+ },
+ "categories": {
+  "Government & Open Data": 2597,
+  "Navigation & Geo/Maps": 1871,
+  "Environment": 1802,
+  "Transport & Mobility": 98,
+  "Energy": 9,
+  "Statistics & Economy": 5,
+  "Hazards": 4,
+  "Health": 2
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `BE` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Belgium_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6388
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
